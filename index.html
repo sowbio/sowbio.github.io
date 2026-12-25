@@ -1,787 +1,139 @@
- <!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-
 <head>
-    <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-          content="Portfolio scientifique d'Ousmane Sow — Microbiologie, génomique, microbiome et bioinformatique.">
-
-    <meta name="author"
-          content="Ousmane Sow">
-
-    <title>
-        Ousmane Sow | Microbiologie & Bioinformatique
-    </title>
-
-    <link rel="stylesheet"
-          href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102846">
+  <meta name="description" content="Portfolio scientifique d'Ousmane Sow : microbiologie, génomique comparative, bioinformatique, microbiome, publications et compétences.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ousmane Sow — Portfolio scientifique">
+  <meta property="og:description" content="Microbiologie · Génomique · Bioinformatique — Projets, compétences et publication scientifique.">
+  <link rel="canonical" href="https://sowbio.github.io/">
+  <title>Ousmane Sow — Portfolio scientifique</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
-
 <body>
-
-    <!-- =====================================================
-                         NAVIGATION
-    ====================================================== -->
-
-    <nav class="navbar">
-
-        <div class="logo">
-            Ousmane Sow<span>.</span>
+  <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-1.9c-3.1.67-3.76-1.32-3.76-1.32-.5-1.3-1.24-1.64-1.24-1.64-1.02-.7.08-.69.08-.69 1.12.08 1.72 1.15 1.72 1.15 1 .1.5 2.56 3.26 1.71.1-.72.4-1.22.72-1.5-2.47-.28-5.06-1.24-5.06-5.52 0-1.22.43-2.22 1.14-3-.12-.28-.5-1.42.1-2.96 0 0 .94-.3 3.08 1.15A10.7 10.7 0 0 1 12 6.28c.95 0 1.9.13 2.8.38 2.14-1.45 3.08-1.15 3.08-1.15.6 1.54.22 2.68.1 2.96.72.78 1.14 1.78 1.14 3 0 4.3-2.6 5.23-5.08 5.5.4.36.75 1.06.75 2.13v2.99c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></symbol>
+    <symbol id="i-dna" viewBox="0 0 24 24"><path d="M4 3c13 0 3 18 16 18M20 3C7 3 17 21 4 21M7 6h10M7 18h10M9.5 10h5M9.5 14h5"/></symbol>
+    <symbol id="i-virus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4M5 5l3 3m8 8 3 3M5 19l3-3m8-8 3-3"/><circle cx="10" cy="11" r="1"/><circle cx="14" cy="14" r="1"/></symbol>
+    <symbol id="i-pipette" viewBox="0 0 24 24"><path d="m14 4 6 6M13 3l8 8M16 12l-8 8H5l-2 2-1-1 2-2v-3L12 8"/></symbol>
+    <symbol id="i-micro" viewBox="0 0 24 24"><path d="m8 3 6 6m-2-8 4 4-6 6-4-4zM10 13l-2 2m4-2a6 6 0 0 1 5 5M4 21h16M8 21v-2m10 0v2"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 5-6 7 6 7m8-14 6 7-6 7m-2-18-4 22"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M7 16l4-5 4 3 5-8"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 2 16 2 16 0V5M4 12c0 3 16 3 16 0"/></symbol>
+    <symbol id="i-envelope" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5L2 8zm4 3v6c4 3 8 3 12 0v-6m4-3v7"/></symbol>
+  </svg>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Retour à l'accueil"><strong>Ousmane Sow<span style="color:#68dca1">.</span></strong><em>Portfolio scientifique</em></a>
+      <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="navLinks" aria-label="Afficher le menu">☰ Menu</button>
+      <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+        <a href="#home" class="active">Accueil</a><a href="#about">À propos</a><a href="#projects">Projets</a><a href="#publication">Publication</a><a href="#skills">Compétences</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero-photo" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <span class="tiny">Bienvenue sur mon portfolio scientifique</span>
+        <h1 id="hero-heading">Ousmane Sow</h1>
+        <p class="hero-title">Microbiologie · Génomique · Bioinformatique</p>
+        <p class="hero-intro">Explorer la vie microbienne à travers la biologie moléculaire, la génomique comparative, l'analyse du microbiome et la bioinformatique.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#projects">Explorer mon travail</a>
+          <a class="btn btn-outline" href="https://github.com/sowbio" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-github"/></svg> GitHub</a>
         </div>
-
-        <ul class="nav-links">
-
-            <li>
-                <a href="#home">
-                    Accueil
-                </a>
-            </li>
-
-            <li>
-                <a href="#about">
-                    À propos
-                </a>
-            </li>
-
-            <li>
-                <a href="#projects">
-                    Projets
-                </a>
-            </li>
-
-            <li>
-                <a href="#skills">
-                    Compétences
-                </a>
-            </li>
-
-            <li>
-                <a href="#contact">
-                    Contact
-                </a>
-            </li>
-
-        </ul>
-
-    </nav>
-
-
-    <!-- =====================================================
-                         ACCUEIL / HERO
-    ====================================================== -->
-
-    <header id="home"
-            class="hero">
-
-        <!--
-            IMPORTANT :
-            script.js recherche exactement cet ID.
-            Il permet d'afficher les particules,
-            microorganismes et l'ADN animé.
-        -->
-
-        <canvas id="bio-canvas"></canvas>
-
-
-        <div class="hero-content">
-
-            <p class="hero-intro">
-                Bienvenue sur mon portfolio scientifique
-            </p>
-
-
-            <h1>
-                Ousmane
-                <span>Sow</span>
-            </h1>
-
-
-            <h2>
-                Microbiologie • Génomique • Bioinformatique
-            </h2>
-
-
-            <p class="hero-description">
-                Explorer la vie microbienne à travers
-                la biologie moléculaire,
-                la génomique comparative,
-                l'analyse du microbiome
-                et la bioinformatique.
-            </p>
-
-
-            <div class="hero-buttons">
-
-                <a href="#projects"
-                   class="btn primary">
-
-                    Explorer mon travail
-
-                </a>
-
-
-                <a href="https://github.com/sowbio"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="btn secondary">
-
-                    GitHub
-
-                </a>
-
-            </div>
-
-        </div>
-
-
-        <div class="scroll-indicator">
-
-            <span>
-                Explorer
-            </span>
-
-            <div class="scroll-line"></div>
-
-        </div>
-
-    </header>
-
-
-    <!-- =====================================================
-                          À PROPOS
-    ====================================================== -->
-
-    <section id="about"
-             class="section">
-
-        <div class="section-header">
-
-            <p>
-                01 — À PROPOS
-            </p>
-
-            <h2>
-                Sur moi
-            </h2>
-
-        </div>
-
-
-        <div class="about-content">
-
-
-            <div class="about-text">
-
-                <p>
-                    Je suis microbiologiste avec un parcours
-                    multidisciplinaire en biologie médicale,
-                    biologie moléculaire, génétique
-                    et microbiologie.
-                </p>
-
-
-                <p>
-                    Je suis titulaire d'une maîtrise
-                    en Biologie Médicale ainsi que d'un Master
-                    en Biologie Moléculaire et Génétique.
-                    Je poursuis actuellement un Master
-                    en Microbiologie Fondamentale et Appliquée.
-                </p>
-
-
-                <p>
-                    Je m'intéresse particulièrement
-                    à la microbiologie moléculaire,
-                    à la génomique bactérienne,
-                    aux maladies infectieuses
-                    et à la bioinformatique.
-                </p>
-
-
-                <p>
-                    Mes travaux combinent
-                    la microbiologie expérimentale,
-                    la biologie moléculaire
-                    et les approches bioinformatiques
-                    pour étudier la diversité microbienne,
-                    la résistance aux antimicrobiens,
-                    les déterminants de virulence
-                    et l'évolution microbienne.
-                </p>
-
-
-                <p>
-                    Je m'intéresse également
-                    à l'analyse des données de séquençage,
-                    à la génomique comparative,
-                    à l'étude du microbiome
-                    et aux approches computationnelles
-                    appliquées aux microorganismes
-                    et aux maladies infectieuses.
-                </p>
-
-            </div>
-
-
-            <div class="research-focus">
-
-                <div class="focus-item">
-
-                    <span>01</span>
-
-                    Génomique bactérienne
-
-                </div>
-
-
-                <div class="focus-item">
-
-                    <span>02</span>
-
-                    Résistance aux antimicrobiens
-
-                </div>
-
-
-                <div class="focus-item">
-
-                    <span>03</span>
-
-                    Analyse du microbiome
-
-                </div>
-
-
-                <div class="focus-item">
-
-                    <span>04</span>
-
-                    Maladies infectieuses
-
-                </div>
-
-
-                <div class="focus-item">
-
-                    <span>05</span>
-
-                    Bioinformatique & séquençage
-
-                </div>
-
-            </div>
-
-        </div>
-
+      </div>
     </section>
-
-
-    <!-- =====================================================
-                           PROJETS
-    ====================================================== -->
-
-    <section id="projects"
-             class="section projects-section">
-
-        <div class="section-header">
-
-            <p>
-                02 — ŒUVRES SÉLECTIONNÉES
-            </p>
-
-            <h2>
-                Projets de recherche
-            </h2>
-
+    <section id="about" class="section container" aria-labelledby="about-title">
+      <div class="eyebrow">01 — À propos</div>
+      <h2 class="heading" id="about-title">Sur moi</h2>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>Je suis <strong>microbiologiste</strong> avec un parcours multidisciplinaire en biologie médicale, biologie moléculaire, génétique et microbiologie.</p>
+          <p>Mes travaux associent la <strong>microbiologie expérimentale</strong>, la biologie moléculaire et la bioinformatique pour étudier la diversité microbienne, la résistance aux antimicrobiens, les déterminants de virulence et l'évolution des microorganismes.</p>
+          <p>Je m'intéresse particulièrement à la génomique comparative, à la pangénomique microbienne, aux maladies infectieuses, à l'analyse du microbiome et aux approches computationnelles appliquées à la recherche biomédicale.</p>
+          <p>Mon objectif est de poursuivre une carrière en recherche, notamment dans le cadre d'un <strong>doctorat en microbiologie moléculaire ou en génomique fonctionnelle</strong>.</p>
         </div>
-
-
-        <div class="projects-grid">
-
-
-            <!-- =================================================
-                 PROJET 01 : KLEBSIELLA
-            ================================================== -->
-
-            <article class="project-card featured">
-
-                <div class="project-number">
-                    01
-                </div>
-
-
-                <div class="project-content">
-
-                    <p class="project-type">
-                        Génomique comparative
-                    </p>
-
-
-                    <h3>
-                        Klebsiella pneumoniae
-                    </h3>
-
-
-                    <p>
-                        Caractérisation génomique comparative
-                        d'isolats de
-                        <i>Klebsiella pneumoniae</i>
-                        appartenant aux lignées ST307 et ST258.
-                    </p>
-
-
-                    <p>
-                        Le projet intègre le contrôle qualité
-                        des données de séquençage,
-                        le trimming,
-                        l'assemblage de novo,
-                        l'annotation génomique,
-                        le typage MLST,
-                        l'analyse des gènes de résistance
-                        aux antimicrobiens,
-                        l'étude des déterminants de virulence
-                        et des plasmides,
-                        la reconstruction du pangénome
-                        et la phylogénie du génome central.
-                    </p>
-
-
-                    <div class="tags">
-
-                        <span>ST307</span>
-                        <span>ST258</span>
-                        <span>AMR</span>
-                        <span>MLST</span>
-                        <span>SPAdes</span>
-                        <span>Prokka</span>
-                        <span>Panaroo</span>
-                        <span>IQ-TREE</span>
-
-                    </div>
-
-
-                    <a href="https://github.com/sowbio/Klebsiella-Comparative-Genomics"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="project-link">
-
-                        Explorer le projet →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-
-            <!-- =================================================
-                 PROJET 02 : DADA2
-            ================================================== -->
-
-            <article class="project-card">
-
-                <div class="project-number">
-                    02
-                </div>
-
-
-                <div class="project-content">
-
-                    <p class="project-type">
-                        Microbiome
-                    </p>
-
-
-                    <h3>
-                        Analyse DADA2
-                    </h3>
-
-
-                    <p>
-                        Analyse bioinformatique de données
-                        de séquençage d'amplicons 16S
-                        utilisant DADA2.
-                    </p>
-
-
-                    <p>
-                        Le workflow comprend l'inspection
-                        de la qualité des reads,
-                        le filtrage et le trimming,
-                        l'apprentissage des taux d'erreur,
-                        la déréplication,
-                        l'inférence des variants de séquence
-                        d'amplicons (ASV),
-                        la fusion des reads appariés,
-                        l'élimination des chimères
-                        et l'attribution taxonomique.
-                    </p>
-
-
-                    <p>
-                        L'approche permet ensuite
-                        de construire une table d'abondance
-                        et d'explorer la composition
-                        des communautés microbiennes
-                        avec une résolution fine.
-                    </p>
-
-
-                    <div class="tags">
-
-                        <span>R</span>
-                        <span>DADA2</span>
-                        <span>16S</span>
-                        <span>ASV</span>
-                        <span>Microbiome</span>
-
-                    </div>
-
-
-                    <a href="https://github.com/sowbio/tutorial_sow/blob/main/osman-dada2.md"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="project-link">
-
-                        Explorer le projet →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-
-            <!-- =================================================
-                 PROJET 03 : DADA2 + PHYLOSEQ
-            ================================================== -->
-
-            <article class="project-card">
-
-                <div class="project-number">
-                    03
-                </div>
-
-
-                <div class="project-content">
-
-                    <p class="project-type">
-                        Microbiome • Bioinformatique
-                    </p>
-
-
-                    <h3>
-                        DADA2 & phyloseq
-                    </h3>
-
-
-                    <p>
-                        Analyse bioinformatique de données
-                        de microbiome issues du séquençage 16S
-                        combinant DADA2 et phyloseq.
-                    </p>
-
-
-                    <p>
-                        DADA2 est utilisé pour le traitement
-                        des séquences,
-                        l'inférence des ASV
-                        et la construction des données
-                        nécessaires à l'analyse taxonomique.
-                    </p>
-
-
-                    <p>
-                        Les données sont ensuite intégrées
-                        dans phyloseq pour explorer
-                        la composition taxonomique,
-                        visualiser les communautés microbiennes
-                        et étudier la diversité alpha
-                        et la diversité bêta
-                        entre les différents échantillons.
-                    </p>
-
-
-                    <div class="tags">
-
-                        <span>R</span>
-                        <span>DADA2</span>
-                        <span>phyloseq</span>
-                        <span>16S</span>
-                        <span>Diversité α</span>
-                        <span>Diversité β</span>
-
-                    </div>
-
-
-                    <a href="https://github.com/sowbio/tutorial_sow/blob/main/Ousmane_SOW_Mamadou-Demba-BA.md"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="project-link">
-
-                        Explorer le projet →
-
-                    </a>
-
-                </div>
-
-            </article>
-
+        <div class="degrees">
+          <h3 class="subheading" style="display:flex;align-items:center;gap:9px"><svg style="width:25px;height:25px;fill:none;stroke:#0b8d51;stroke-width:1.8"><use href="#i-cap"/></svg> Diplômes et formation</h3>
+          <div class="timeline">
+            <div class="degree in-progress"><div><h4>Master 2 — Microbiologie Fondamentale et Appliquée</h4><p>Université de Bretagne Occidentale, Brest, France</p></div><time>En cours</time></div>
+            <div class="degree"><div><h4>Master — Biologie Moléculaire et Génétique</h4><p>Université Atatürk, Erzurum, Turquie</p></div><time>2023–2025</time></div>
+            <div class="degree"><div><h4>Maîtrise — Biologie Médicale</h4><p>Université Gamal Abdel Nasser de Conakry, Guinée</p></div><time>2019–2021</time></div>
+            <div class="degree"><div><h4>Licence — Biologie</h4><p>Université Gamal Abdel Nasser de Conakry, Guinée</p></div><time>2016–2019</time></div>
+          </div>
         </div>
-
+      </div>
+      <div class="interests" aria-label="Domaines d'intérêt">
+        <div class="interest"><svg aria-hidden="true"><use href="#i-dna"/></svg><strong>Génomique<br>bactérienne</strong></div>
+        <div class="interest"><svg aria-hidden="true"><use href="#i-pipette"/></svg><strong>Résistance aux<br>antimicrobiens</strong></div>
+        <div class="interest"><svg aria-hidden="true"><use href="#i-virus"/></svg><strong>Analyse du<br>microbiome</strong></div>
+        <div class="interest"><svg aria-hidden="true"><use href="#i-micro"/></svg><strong>Maladies<br>infectieuses</strong></div>
+        <div class="interest"><svg aria-hidden="true"><use href="#i-code"/></svg><strong>Bioinformatique<br>et séquençage</strong></div>
+      </div>
     </section>
-
-
-    <!-- =====================================================
-                         COMPÉTENCES
-    ====================================================== -->
-
-    <section id="skills"
-             class="section">
-
-        <div class="section-header">
-
-            <p>
-                03 — COMPÉTENCES
-            </p>
-
-            <h2>
-                Expertise technique
-            </h2>
-
-        </div>
-
-
-        <div class="skills-grid">
-
-
-            <div class="skill-group">
-
-                <h3>
-                    Microbiologie expérimentale
-                </h3>
-
-                <p>
-                    Culture bactérienne •
-                    Culture fongique •
-                    Travail stérile •
-                    Antibiogramme •
-                    Coloration de Gram •
-                    Identification microbienne •
-                    Préparation des milieux •
-                    Bioessais microbiologiques
-                </p>
-
-            </div>
-
-
-            <div class="skill-group">
-
-                <h3>
-                    Biologie moléculaire
-                </h3>
-
-                <p>
-                    PCR •
-                    qPCR •
-                    Extraction ADN/ARN •
-                    Transcription inverse •
-                    Électrophorèse •
-                    SDS-PAGE •
-                    Western blot
-                </p>
-
-            </div>
-
-
-            <div class="skill-group">
-
-                <h3>
-                    Génomique bactérienne
-                </h3>
-
-                <p>
-                    FastQC •
-                    fastp •
-                    SPAdes •
-                    QUAST •
-                    Prokka •
-                    MLST •
-                    AMRFinderPlus •
-                    Kleborate •
-                    PlasmidFinder •
-                    Panaroo •
-                    IQ-TREE
-                </p>
-
-            </div>
-
-
-            <div class="skill-group">
-
-                <h3>
-                    Microbiome
-                </h3>
-
-                <p>
-                    DADA2 •
-                    phyloseq •
-                    SILVA •
-                    ASV •
-                    Attribution taxonomique •
-                    Diversité alpha •
-                    Diversité bêta •
-                    Séquençage 16S
-                </p>
-
-            </div>
-
-
-            <div class="skill-group">
-
-                <h3>
-                    Programmation & analyse de données
-                </h3>
-
-                <p>
-                    R •
-                    Python •
-                    Bash •
-                    Linux/Unix •
-                    Statistiques •
-                    Visualisation de données
-                </p>
-
-            </div>
-
-
-            <div class="skill-group">
-
-                <h3>
-                    Bioinformatique
-                </h3>
-
-                <p>
-                    Galaxy •
-                    BLAST •
-                    NCBI •
-                    KEGG •
-                    SILVA •
-                    Git •
-                    GitHub •
-                    Analyse comparative de génomes
-                </p>
-
-            </div>
-
-        </div>
-
+    <section class="section container" id="projects" aria-labelledby="projects-title">
+      <div class="eyebrow">02 — Projets de recherche</div><h2 class="heading" id="projects-title">Projets de recherche</h2>
+      <div class="project-grid">
+        <article class="project featured">
+          <div class="project-image project-image--polar"><img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/e/e1/DSM_111061.jpg" loading="lazy" alt="Photomicrographie réelle de Polaribacter sp. AHE53.11, collection DSMZ" referrerpolicy="no-referrer"><span class="image-caption">Polaribacter sp. — DSMZ</span></div>
+          <div class="project-body"><div class="project-title-row"><span class="project-number">01</span><h3><em>Polaribacter</em></h3></div><div class="project-domain">Pangénomique et spécialisation fonctionnelle</div><p>Étude comparative de <strong>48 génomes</strong> de <em>Polaribacter</em> (41 MAGs et 7 autres génomes) pour explorer la diversité génomique et le potentiel de dégradation des polysaccharides algaux. Annotation des CAZymes et PUL, analyse des six clades, phylogénomique et tests multivariés de robustesse.</p><div class="tags"><span class="tag">anvi'o</span><span class="tag">CAZymes</span><span class="tag">PUL</span><span class="tag">Pangénomique</span><span class="tag">PERMANOVA</span><span class="tag">R / Python</span></div><a class="project-link" href="https://github.com/sowbio/Polaribacter-Comparative-Genomics-EBAM2026" target="_blank" rel="noopener noreferrer" aria-label="Explorer le projet Polaribacter sur GitHub">Explorer le projet <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="project">
+          <div class="project-image project-image--kleb"><img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/2/27/Klebsiella-pneumoniae.jpg" loading="lazy" alt="Vraie micrographie électronique de Klebsiella pneumoniae (CDC/Janice Carr)"><span class="image-caption">K. pneumoniae — CDC</span></div>
+          <div class="project-body"><div class="project-title-row"><span class="project-number">02</span><h3><em>Klebsiella pneumoniae</em></h3></div><div class="project-domain">Génomique comparative et antibiorésistance</div><p>Caractérisation génomique comparative d'isolats de <em>K. pneumoniae</em> appartenant aux lignées ST307 et ST258. Contrôle qualité, assemblage, annotation, MLST, analyse des gènes d'antibiorésistance, facteurs de virulence, plasmides, pangénome et phylogénie.</p><div class="tags"><span class="tag">ST307 / ST258</span><span class="tag">SPAdes</span><span class="tag">Prokka</span><span class="tag">MLST</span><span class="tag">Panaroo</span><span class="tag">IQ-TREE</span></div><a class="project-link" href="https://github.com/sowbio/Klebsiella-Comparative-Genomics" target="_blank" rel="noopener noreferrer">Explorer le projet <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="project">
+          <div class="project-image" role="img" aria-label="Graphique illustratif de contrôle qualité des séquences dans un workflow DADA2">
+            <svg class="chart" viewBox="0 0 330 210" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg"><rect width="330" height="210" fill="#fafcfd"/><text x="165" y="22" text-anchor="middle" font-size="13" font-family="Arial" font-weight="bold" fill="#233c52">Qualité des reads (illustration)</text><line x1="42" y1="177" x2="308" y2="177" stroke="#879da6"/><line x1="42" y1="35" x2="42" y2="177" stroke="#879da6"/><g stroke="#e1e9ed" stroke-width="1"><line x1="42" y1="60" x2="308" y2="60"/><line x1="42" y1="95" x2="308" y2="95"/><line x1="42" y1="130" x2="308" y2="130"/></g><g font-family="Arial" font-size="10" fill="#5a7179"><text x="15" y="64">35</text><text x="15" y="100">25</text><text x="15" y="136">15</text><text x="15" y="178">0</text><text x="42" y="192">0</text><text x="132" y="192">100</text><text x="236" y="192">200</text><text x="299" y="192">250</text><text transform="translate(13 143) rotate(-90)">Score Phred</text><text x="165" y="205" text-anchor="middle">Position (bp)</text></g><path d="M42,48 L70,51 L98,52 L126,55 L154,58 L182,60 L210,62 L238,67 L265,77 L286,94 L307,121 L307,150 L286,128 L265,105 L238,89 L210,76 L182,72 L154,70 L126,68 L98,65 L70,63 L42,60Z" fill="#a6dcb4" opacity=".55"/><polyline points="42,49 70,51 98,54 126,57 154,58 182,62 210,65 238,68 265,77 286,93 307,116" fill="none" stroke="#098952" stroke-width="3" stroke-linecap="round"/><polyline points="42,59 70,61 98,63 126,66 154,69 182,72 210,77 238,83 265,92 286,112 307,144" fill="none" stroke="#4b99bd" stroke-width="1.7"/></svg>
+          </div>
+          <div class="project-body"><div class="project-title-row"><span class="project-number">03</span><h3>Analyse DADA2</h3></div><div class="project-domain">Microbiome · Séquençage 16S</div><p>Traitement de données de séquençage d'amplicons 16S avec DADA2 : inspection des reads, filtrage, apprentissage des taux d'erreur, déréplication, inférence des ASV, fusion des paires, suppression des chimères et assignation taxonomique.</p><div class="tags"><span class="tag">R</span><span class="tag">DADA2</span><span class="tag">16S</span><span class="tag">ASV</span><span class="tag">SILVA</span></div><a class="project-link" href="https://github.com/sowbio/sowbio.github.io/blob/main/CC2-DADA2.md" target="_blank" rel="noopener noreferrer">Explorer le projet <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="project">
+          <div class="project-image" role="img" aria-label="Graphique PCoA illustratif à trois groupes pour l'analyse de diversité bêta, non issu des données du projet">
+            <svg class="chart" viewBox="0 0 330 210" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg"><rect width="330" height="210" fill="#fafcfd"/><text x="165" y="23" text-anchor="middle" font-size="13" font-family="Arial" font-weight="bold" fill="#233c52">PCoA — Bray-Curtis</text><g stroke="#dce6eb"><line x1="41" y1="50" x2="41" y2="171"/><line x1="41" y1="171" x2="297" y2="171"/><line x1="41" y1="112" x2="297" y2="112" stroke-dasharray="3 4"/><line x1="164" y1="50" x2="164" y2="171" stroke-dasharray="3 4"/></g><ellipse cx="100" cy="121" rx="41" ry="30" transform="rotate(-20 100 121)" fill="#5caee8" opacity=".12" stroke="#3599d1" stroke-width="1.6"/><ellipse cx="215" cy="84" rx="40" ry="27" transform="rotate(12 215 84)" fill="#f7b76b" opacity=".14" stroke="#e89039" stroke-width="1.6"/><ellipse cx="210" cy="148" rx="38" ry="20" transform="rotate(-13 210 148)" fill="#76c68e" opacity=".13" stroke="#35a15b" stroke-width="1.6"/><g fill="#398ed0"><circle cx="74" cy="127" r="4"/><circle cx="82" cy="109" r="4"/><circle cx="99" cy="115" r="4"/><circle cx="104" cy="139" r="4"/><circle cx="124" cy="109" r="4"/><circle cx="111" cy="123" r="4"/><circle cx="89" cy="133" r="4"/><circle cx="123" cy="125" r="4"/></g><g fill="#ee9949"><circle cx="183" cy="88" r="4"/><circle cx="202" cy="65" r="4"/><circle cx="222" cy="79" r="4"/><circle cx="216" cy="100" r="4"/><circle cx="241" cy="83" r="4"/><circle cx="235" cy="103" r="4"/><circle cx="199" cy="95" r="4"/></g><g fill="#46a96e"><circle cx="183" cy="151" r="4"/><circle cx="198" cy="143" r="4"/><circle cx="220" cy="160" r="4"/><circle cx="237" cy="145" r="4"/><circle cx="217" cy="139" r="4"/><circle cx="209" cy="153" r="4"/><circle cx="226" cy="150" r="4"/></g><g fill="#506777" font-family="Arial" font-size="10"><text x="165" y="194" text-anchor="middle">PC1 (32,6 %)</text><text transform="translate(16 149) rotate(-90)">PC2 (18,9 %)</text></g><g font-family="Arial" font-size="10" fill="#506777"><circle cx="269" cy="41" r="4" fill="#398ed0"/><text x="278" y="44">G1</text><circle cx="269" cy="57" r="4" fill="#ee9949"/><text x="278" y="60">G2</text><circle cx="269" cy="73" r="4" fill="#46a96e"/><text x="278" y="76">G3</text></g><text x="51" y="32" font-size="9" fill="#8b9b9e">Schéma illustratif</text></svg>
+          </div>
+          <div class="project-body"><div class="project-title-row"><span class="project-number">04</span><h3>DADA2 &amp; phyloseq</h3></div><div class="project-domain">Microbiome · Diversité microbienne</div><p>Analyse de communautés microbiennes 16S combinant DADA2 et phyloseq : inférence des ASV, tableaux d'abondance, composition taxonomique, diversité alpha et bêta, visualisation et comparaison des profils entre échantillons.</p><div class="tags"><span class="tag">DADA2</span><span class="tag">phyloseq</span><span class="tag">R</span><span class="tag">16S</span><span class="tag">Diversité α / β</span></div><a class="project-link" href="https://github.com/sowbio/sowbio.github.io/blob/main/CC2-DADA2.md" target="_blank" rel="noopener noreferrer">Explorer le projet <span aria-hidden="true">→</span></a></div>
+        </article>
+      </div>
     </section>
-
-
-    <!-- =====================================================
-                            CONTACT
-    ====================================================== -->
-
-    <section id="contact"
-             class="section contact-section">
-
-        <div class="section-header">
-
-            <p>
-                04 — CONTACT
-            </p>
-
-            <h2>
-                Connectons-nous
-            </h2>
-
+    <section class="section container" id="publication" aria-labelledby="pub-title">
+      <div class="eyebrow">03 — Publication scientifique</div><h2 class="heading" id="pub-title">Publication scientifique</h2>
+      <article class="publication">
+        <div class="pub-art" aria-hidden="true"><div class="journal-cover"><div class="journal-label">Food<br>Bioscience</div><small>Elsevier · 2026</small></div></div>
+        <div><span class="pub-category">Article scientifique · 2026</span><div class="pub-journal">Food Bioscience — Elsevier · Volume 86 · Article 110378</div>
+          <h3 class="pub-title">Changes in PCSK9 and FASN Expression Following Tannic Acid Administration in Monosodium Glutamate-Treated Rats: An Integrated Bioinformatics and Experimental Study</h3>
+          <p class="pub-authors"><strong>Ousmane Sow</strong>, Medine Sibel Orhun, Esra Nur Yesilkent et Hamid Ceylan.</p>
+          <p class="pub-note">Étude intégrant bioinformatique et expérimentations moléculaires pour analyser les variations de l'expression de PCSK9 et FASN dans un modèle expérimental chez le rat.</p>
+          <div class="pub-links"><a class="btn btn-primary" href="https://doi.org/10.1016/j.fbio.2026.110378" target="_blank" rel="noopener noreferrer">Lire l'article ↗</a><div class="doi">DOI : <a href="https://doi.org/10.1016/j.fbio.2026.110378" target="_blank" rel="noopener noreferrer">10.1016/j.fbio.2026.110378</a></div></div>
         </div>
-
-
-        <p class="contact-text">
-
-            Intéressé par la microbiologie,
-            la génomique,
-            le microbiome
-            ou la bioinformatique ?
-
-            Découvrez mes recherches,
-            mes ressources
-            et mes projets scientifiques,
-            ou contactez-moi directement
-            pour échanger autour
-            de la recherche,
-            de collaborations
-            ou d'opportunités scientifiques.
-
-        </p>
-
-
-        <div class="hero-buttons">
-
-            <a href="mailto:sow895298@gmail.com"
-               class="btn primary">
-
-                Me contacter
-
-            </a>
-
-
-            <a href="https://github.com/sowbio"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="btn secondary">
-
-                Visiter mon GitHub
-
-            </a>
-
-        </div>
-
-
-        <p class="contact-text"
-           style="margin-top: 28px;
-                  font-size: 0.95rem;">
-
-            Email :
-            <a href="mailto:sow895298@gmail.com"
-               style="color: #55e6c1;">
-
-                sow895298@gmail.com
-
-            </a>
-
-        </p>
-
+      </article>
     </section>
-
-
-    <!-- =====================================================
-                             FOOTER
-    ====================================================== -->
-
-    <footer>
-
-        <p>
-            © 2026 Ousmane Sow —
-            Microbiologie • Génomique • Bioinformatique
-        </p>
-
-    </footer>
-
-
-    <!-- =====================================================
-                    JAVASCRIPT / ANIMATIONS
-    ====================================================== -->
-
-    <script src="script.js"></script>
-
+    <section class="section container" id="skills" aria-labelledby="skills-title">
+      <div class="eyebrow">04 — Compétences</div><h2 class="heading" id="skills-title">Expertise technique</h2>
+      <div class="skill-grid">
+        <article class="skill"><span class="skill-icon"><svg aria-hidden="true"><use href="#i-micro"/></svg></span><div><h3>Microbiologie expérimentale</h3><p>Cultures bactériennes et fongiques, techniques aseptiques, préparation des milieux, identification microbienne, bioessais et antibiogrammes.</p></div></article>
+        <article class="skill"><span class="skill-icon"><svg aria-hidden="true"><use href="#i-dna"/></svg></span><div><h3>Biologie moléculaire</h3><p>Extraction ADN/ARN, synthèse d'ADNc, PCR, qPCR, électrophorèse, SDS-PAGE, Western blot et expression génique.</p></div></article>
+        <article class="skill"><span class="skill-icon"><svg aria-hidden="true"><use href="#i-db"/></svg></span><div><h3>Génomique comparative</h3><p>FastQC, fastp, SPAdes, QUAST, Prokka, MLST, AMR, Panaroo, anvi'o, MAFFT et IQ-TREE.</p></div></article>
+        <article class="skill"><span class="skill-icon"><svg aria-hidden="true"><use href="#i-virus"/></svg></span><div><h3>Microbiome</h3><p>DADA2, phyloseq, SILVA, ASV, attribution taxonomique, phylogénie, diversité alpha et bêta, séquençage 16S.</p></div></article>
+        <article class="skill"><span class="skill-icon"><svg aria-hidden="true"><use href="#i-chart"/></svg></span><div><h3>Programmation et statistiques</h3><p>R / RStudio, Python, Bash, Linux/Unix, PERMANOVA, PCoA, statistiques et visualisation de données.</p></div></article>
+        <article class="skill"><span class="skill-icon"><svg aria-hidden="true"><use href="#i-code"/></svg></span><div><h3>Bioinformatique</h3><p>BLAST, DIAMOND, HMMER, dbCAN/CAZy, annotation des PUL, Galaxy, NCBI, Git et GitHub.</p></div></article>
+      </div>
+    </section>
+    <section class="contact-section container" id="contact" aria-labelledby="contact-title">
+      <div class="eyebrow">05 — Contact</div><h2 class="heading" id="contact-title">Connectons-nous</h2>
+      <div class="contact-band">
+        <div><p>Intéressé par la microbiologie, la génomique, le microbiome ou la bioinformatique ? Découvrez mes projets scientifiques ou contactez-moi pour échanger sur la recherche, des collaborations et des opportunités doctorales.</p></div>
+        <div class="contact-right"><div class="actions"><a class="btn btn-primary" href="mailto:sow895298@gmail.com"><svg style="fill:none;stroke:currentColor;stroke-width:2" aria-hidden="true"><use href="#i-envelope"/></svg> Me contacter</a><a class="btn btn-light" href="https://github.com/sowbio" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-github"/></svg> Visiter mon GitHub</a></div><div class="email"><svg style="fill:none;stroke:currentColor;stroke-width:2" aria-hidden="true"><use href="#i-envelope"/></svg> Email : <a href="mailto:sow895298@gmail.com">sow895298@gmail.com</a></div><p class="contact-inline">Ouvert aux échanges scientifiques et aux collaborations.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><span>© 2026 Ousmane Sow — Microbiologie · Génomique · Bioinformatique</span><button type="button" class="credits" id="creditsOpen">Crédits des photographies</button></div></footer>
+  <dialog class="credit-dialog" id="creditDialog" aria-label="Crédits des photographies"><h3>Crédits photographiques</h3><p>Les deux photographies de microorganismes sont réelles et ne représentent pas les résultats expérimentaux spécifiques des projets présentés.</p><p><strong>Campus UBO :</strong> Viditu / <a href="https://commons.wikimedia.org/wiki/File:Universit%C3%A9_de_Bretagne_Occidentale.jpg" target="_blank" rel="noopener">Wikimedia Commons</a> — CC BY 2.0. Photographie recadrée.</p><p><strong>Polaribacter sp. :</strong> DSMZ / <a href="https://commons.wikimedia.org/wiki/File:DSM_111061.jpg" target="_blank" rel="noopener">Wikimedia Commons</a> — CC BY 4.0. Photographie recadrée.</p><p><strong>Klebsiella pneumoniae :</strong> Janice Carr / CDC / <a href="https://commons.wikimedia.org/wiki/File:Klebsiella-pneumoniae.jpg" target="_blank" rel="noopener">Wikimedia Commons</a> — domaine public (États-Unis). Photographie recadrée.</p><p>Les graphiques « DADA2 » et « PCoA » sont des illustrations schématiques, et non des résultats ou figures issus des jeux de données du portfolio.</p><button class="credit-close" type="button" id="creditsClose">Fermer</button></dialog>
+  <script src="script.js" defer></script>
 </body>
-
 </html>
